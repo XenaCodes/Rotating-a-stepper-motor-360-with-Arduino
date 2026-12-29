@@ -3,7 +3,7 @@ My second solo electronics project. It uses an Arduino to make a stepper motor t
 
 ## Components used
  - Breadboard and Jumper Wires
- - Arduino Board (I am using Ae=rduino Mega 2560)
+ - Arduino Board (I am using Arduino Mega 2560)
  - Female dc barrel jack
  - Stepper Motor 28BYJ-48 5VDC
  - Motor Driver
